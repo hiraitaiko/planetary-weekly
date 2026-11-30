@@ -1,0 +1,447 @@
+{
+ "week": "2026-W49",
+ "generated": "2026-11-30",
+ "since": "2026-11-14",
+ "n_scanned": 1113,
+ "picks": [
+  {
+   "journal": "EPSL",
+   "jweight": 0.7,
+   "title": "Morphology and dynamics of steep-fronted glaciers around Alba Mons, Mars",
+   "doi": "https://doi.org/10.1016/j.epsl.2026.120444",
+   "url": "https://doi.org/10.1016/j.epsl.2026.120444",
+   "date": "2026-11-10",
+   "authors": [
+    "Noé Le Becq",
+    "Léo Scordia",
+    "Susan J. Conway",
+    "Anna Grau Galofre",
+    "Nicolas Mangold",
+    "Valentin Bickel"
+   ],
+   "n_authors": 7,
+   "abstract": "Martian ice-rich landforms, generically referred to as Viscous Flow Features (VFFs), are key to understanding the Late Amazonian climate history of Mars, as its evolution may be recorded in the internal structure and dynamics of these deposits. In this study, we report the occurrence of 29 steep-fronted, pole-facing lobate deposits identified within craters (24) and pits (5) larger than 2 km in diameter in the Alba Mons region of Mars. We interpret these deposits, which extend 1-3 km downslope and can reach thicknesses exceeding 200 m at their termini, as debris-covered glaciers. Their most distinctive feature is a steep (up to 42°) terminal scarp, tens to hundreds of meters high, which truncates surface flow features. This morphology has not been previously described for Martian debris covered glaciers, but resembles the steep termini of some debris-covered or rock glaciers on Earth. We propose that these steep-fronts result from sublimation-driven retreat of ice at the glacier termini. The steep fronts exhibit two superposed textural units. We argue that these do not reflect internal layering, but instead correspond to distinct components of the glacier system: a lower, rougher and steeper unit that we interpret as a debris accumulation (moraine-like), and an upper, smoother unit corresponding to the ice-rich body of the glacier. This debris accumulation is likely sourced from the degraded crater headwalls and transported by the flowing glacier before accumulating at the front as ice sublimates. Finally, our comparison with a debris-covered glacier in northern Iceland reveals similar frontal morphologies, supporting the interpretation of the two textural units of the Martian deposits. Combined with glacial flow model and climate model outputs, our results suggest that these deposits represent the remnants of ice deposits formed during a recent colder, high-obliquity period and preserved under favorable topographic conditions on pole-facing crater slopes. Although their present-day geometry indicates a state of disequilibrium, characterized by mass deficits in the distal regions and excess ice in the source areas, our results show that their distinctive steep-fronted morphology arises from the combined effects of ice flow and sublimation-driven marginal ablation. These findings underscore the critical roles of local topography and debris-ice interactions in governing the preservation, evolution, and geomorphic expression of ice-rich deposits on Mars.",
+   "cited_by": 0,
+   "hits": [
+    "mars",
+    "martian"
+   ],
+   "general": [],
+   "relevance": 8,
+   "buzz": 4,
+   "summary_ja": "火星のアルバ・モンス周辺で、クレーターやピット内にある急峻な前面を持つ極向きの舌状堆積物29個を報告し、デブリ被覆氷河と解釈している。長さは1〜3 km、末端の厚さは200 mを超え、最大42°に達する急な末端崖が特徴である。この形態は火星のデブリ被覆氷河では未記載で、地球の一部のデブリ被覆氷河やロックグレーシャーに似るとされる。急な前面は末端での氷の昇華による後退で生じたと提案され、2つの表面組織ユニットは内部層ではなく、下部のデブリ集積(モレーン状)と上部の氷に富む本体に対応すると論じている。",
+   "why": "火星の氷に富む地形とアマゾン後期の気候史を扱い、火星地質・水の関心に直結する。",
+   "score": 6.53
+  },
+  {
+   "journal": "GCA",
+   "jweight": 0.7,
+   "title": "Oued Chebeika 002 at the nanoscale: microstructures, composition and comparison with CI-like materials",
+   "doi": "https://doi.org/10.1016/j.gca.2026.11.028",
+   "url": "https://doi.org/10.1016/j.gca.2026.11.028",
+   "date": "2026-11-01",
+   "authors": [
+    "Roberto Conconi",
+    "Corentin Le Guillou",
+    "Sophie Meuret",
+    "Valentine Megevand",
+    "Adrien Teurtrie",
+    "Sylvain Laforet"
+   ],
+   "n_authors": 8,
+   "abstract": "Oued Chebeika 002, a CI (Ivuna-type) carbonaceous chondrite recovered in the Moroccan desert in 2024, represents one of the rarest and most pristine samples available to investigate early Solar System processes. In this study, we present a comprehensive nanoscale characterization of the main components of Oued Chebeika 002 (i.e. phyllosilicates, sulfides, magnetite, and carbonates) using transmission electron microscopy, with the aim of resolving its submicrometric mineralogical heterogeneity, constraining the physicochemical conditions of aqueous alteration on its parent body, and comparing these features with those observed in other CI chondrites and samples returned from asteroids Ryugu and Bennu. Our observations reveal a complex mineral assemblage dominated by phyllosilicates intimately associated with Fe-sulfides, magnetite, and carbonates. Overall, the mineral assemblage closely resembles those of CI chondrites and samples from Ryugu and Bennu, suggesting that aqueous alteration processes were broadly similar across their parent body(ies). In particular, the occurrence of dolomite is consistent with precipitation from brines, while its compositional zoning and complex microstructures, including mottled and ribbon-like textures, suggest formation through metastable precursors and subsequent dissolution–reprecipitation and re-equilibration processes. Magnetite spherulites and spherules likewise record distinct non-equilibrium processes. The former is characterized by a radiating microstructure and likely formed through a non-classical crystallization pathway from supersaturated solutions, whereas the latter displays surface etch pits indicative of dissolution. Taken together, the microstructural characteristics of both carbonate and magnetite are indicative of formation and alteration under dynamic, non-equilibrium conditions, highlighting the evolving nature of aqueous solutions in CI parent body(ies).",
+   "cited_by": 0,
+   "hits": [
+    "bennu",
+    "ryugu",
+    "carbonaceous chondrite"
+   ],
+   "general": [],
+   "relevance": 7,
+   "buzz": 4,
+   "summary_ja": "2024年にモロッコで回収されたCI(イヴナ型)炭素質コンドライト Oued Chebeika 002 について、透過型電子顕微鏡でフィロケイ酸塩、硫化物、磁鉄鉱、炭酸塩をナノスケールで調べた研究である。鉱物組合せはCIコンドライトおよびRyugu・Bennu試料とよく似ており、母天体での水質変成が広く類似していたことを示唆するという。ドロマイトはブラインからの沈殿と整合的で、組成累帯や複雑な微細構造は、準安定な前駆物質を経た溶解・再沈殿と再平衡を示すと解釈されている。磁鉄鉱の球状体なども非平衡過程を記録するとされる。",
+   "why": "RyuguやBennu試料との比較を含むCI炭素質コンドライトの水質変成研究で、過去に高評価だった小惑星試料の研究と近い。",
+   "score": 6.43
+  },
+  {
+   "journal": "EPSL",
+   "jweight": 0.7,
+   "title": "The oxygen isotope evolution of CM chondrites during aqueous alteration",
+   "doi": "https://doi.org/10.1016/j.epsl.2026.120415",
+   "url": "https://doi.org/10.1016/j.epsl.2026.120415",
+   "date": "2026-10-23",
+   "authors": [
+    "Martin D. Suttle",
+    "Bianka Babrian"
+   ],
+   "n_authors": 2,
+   "abstract": "We investigate three unresolved questions in CM chondrite research: (1) what was the initial O-isotope composition of their accreted water? (2) How much water was accreted? And (3) Did aqueous alteration proceed under open or closed-system conditions? We approach this problem through numerical modelling of the aqueous alteration process using an O-isotope perspective. Our model simulates dissolution and mixing between dry rock and the fluid reservoir, secondary mineralisation (phyllosilicate and calcite) and, in some scenarios open-system evaporative loss. Previously published O-isotope measurements (CM chondrite bulk rock, and T1 and T2 calcite) and a suitable alteration extent (65–85 vol%) are used as constraints against which viable alteration scenarios must match. We find the most likely conditions for alteration were the accretion of water-ice with an approximately Earth-like composition (plotting on or close to the intersection between the TFL and the PCM) and with a δ 18 O value <30 ‰ and likely at ∼5 ‰, prograde conditions (increasing temperature with time), T1 formation before significant protolith was dissolved, an initial water-to-rock (mass) ratio of ∼0.6 and moderate open system evaporative water loss. The most surprising result of this study is the isotopically light (relatively 16 O-rich) initial water composition. We show that this is consistent with fluid compositions independently determined from several other studies. This implies that outer Solar System water was not ubiquitously 16 O-poor, as might have been expected based on the composition of isotopically anomalous cosmic symplectite found in Acfer 094.",
+   "cited_by": 0,
+   "hits": [],
+   "general": [
+    "solar system"
+   ],
+   "relevance": 7,
+   "buzz": 5,
+   "summary_ja": "CMコンドライトの水質変成について、初期の集積水のO同位体組成、集積水量、開放系か閉鎖系かという3つの未解決問題を、数値モデルで検討した研究である。溶解と混合、層状ケイ酸塩や方解石の二次鉱物形成、場合によっては開放系での蒸発損失を模擬し、既報のO同位体測定値と変質度65〜85 vol%を制約に用いている。最も可能性が高い条件として、地球に近い組成で δ18O が30‰未満(おそらく約5‰)の水氷の集積、昇温過程、初期水/岩石質量比約0.6、中程度の開放系蒸発損失が得られた。最も意外な結果は、初期水が同位体的に軽い(16Oに富む)ことだと述べている。",
+   "why": "炭素質隕石の水質変成と水の起源は、氷天体や前生物化学の背景として、BennuやRyuguの研究を好む読者の関心に近い。",
+   "score": 6.4
+  },
+  {
+   "journal": "EPSL",
+   "jweight": 0.7,
+   "title": "Constraints on repeated polygonal ground formation at Gale crater, Mars",
+   "doi": "https://doi.org/10.1016/j.epsl.2026.120425",
+   "url": "https://doi.org/10.1016/j.epsl.2026.120425",
+   "date": "2026-11-10",
+   "authors": [
+    "Madison L. Turner",
+    "Emmy B. Hughes",
+    "W. Rapin",
+    "Steven G. Banham",
+    "Frances Rivera‐Hernández",
+    "Aster Cowart"
+   ],
+   "n_authors": 7,
+   "abstract": "",
+   "cited_by": 0,
+   "hits": [
+    "mars",
+    "gale crater"
+   ],
+   "general": [],
+   "relevance": 7,
+   "buzz": 3,
+   "summary_ja": "",
+   "why": "ゲイル・クレーターの多角形地形という火星地質の話題だが、アブストラクトがなく内容を判断できない。",
+   "score": 5.8
+  },
+  {
+   "journal": "PNAS",
+   "jweight": 0.8,
+   "title": "Windblown dunes are born in sand at the brink of transport",
+   "doi": "https://doi.org/10.1073/pnas.2613085123",
+   "url": "https://doi.org/10.1073/pnas.2613085123",
+   "date": "2026-11-20",
+   "authors": [
+    "M. Colin Marvin",
+    "Alex Gleason",
+    "C. Narteau",
+    "Olivier Rozier",
+    "M. G. A. Lapôtre"
+   ],
+   "n_authors": 5,
+   "abstract": "Windblown dunes are found everywhere in the Solar System where a supply of loose sediment is mobilized by gas flows, from the sluggish winds of Venus to speed-of-sound sublimation flows on comets. Their abundance is nontrivial because dunes only form where grains hop ballistically (\"saltate\"). This implies that winds across the Solar System reach \"goldilocks\" speeds that are just right to initiate and maintain saltation of whatever sediment is available despite vast variations in material and fluid properties, and gravity. Based on select observations, it was proposed that dune fields may be characterized by a near-threshold transport state where dune-forming winds minimally exceed the saltation threshold on Earth. Here, we demonstrate that this is indeed the case globally. Next, we show that, unlike riverbeds-which evolve to a similar state through adjustments of channel geometry-dune fields are born in it due to the rapid decrease in wind frequency with increasing wind speed. These results imply that grain sizes in windblown dunes provide a robust record of formative winds, such that corresponding wind speeds can be estimated from aeolian sandstones and dune deposits across planets. The near-threshold state of windblown dunes thus opens a promising line of investigation for paleoenvironmental and paleoclimate reconstructions on Earth and beyond.",
+   "cited_by": 0,
+   "hits": [],
+   "general": [
+    "planet",
+    "comet",
+    "venus",
+    "solar system"
+   ],
+   "relevance": 5,
+   "buzz": 6,
+   "summary_ja": "風成砂丘は太陽系の様々な天体で見られるが、砂丘を形成する風は、地球上で飽和(サルテーション)閾値をわずかに超える程度の「閾値近傍」状態にあることを、全球的に示したという研究である。河床が流路形状の調整でこの状態に至るのに対し、砂丘地帯は風速の増加に伴う風の頻度の急減により、最初からこの状態で生まれると論じている。このため砂丘や風成砂岩の粒径は形成時の風を頑健に記録し、風速を推定できると述べている。惑星上を含む古環境・古気候復元への応用が示唆されている。",
+   "why": "火星を含む惑星風成地形から古風速を推定する枠組みで、火星の砂リップル研究を評価した読者に関連する。",
+   "score": 5.6
+  },
+  {
+   "journal": "GCA",
+   "jweight": 0.7,
+   "title": "Boron isotope fractionation in siliceous hot spring sinters: Geochemical implications for biosignatures",
+   "doi": "https://doi.org/10.1016/j.gca.2026.09.023",
+   "url": "https://doi.org/10.1016/j.gca.2026.09.023",
+   "date": "2026-10-08",
+   "authors": [
+    "Eizo Nakamura",
+    "Chie Sakaguchi",
+    "K. Kobayashi",
+    "Van Nghiem Dao",
+    "E.A. Kalinina",
+    "Hidehisa Tsuchida"
+   ],
+   "n_authors": 11,
+   "abstract": "Siliceous hot spring sinters preserve coupled mineralogical, geochemical, and isotopic signatures generated during microbial silicification and therefore represent valuable archives of biosignature formation. However, the mechanistic criteria for distinguishing biologically influenced silicification from abiotic silica precipitation remain poorly constrained. Here we present paired boron-isotope and comprehensive multi-element datasets (up to 57 elements) for opaline silica sinters and coexisting waters from four hydrothermal systems spanning a wide range of physicochemical conditions (pH 2–8; 30–98 °C): the Taupo Volcanic Zone (New Zealand), Misasa (Japan), Puga (India), and El Tatio (Chile). Hydrothermal waters exhibit a relatively restricted range of δ 11 B values (≈ −5 to − 1‰, except Puga at ≈ −13‰), whereas associated silica sinters display much larger isotopic variability (≈ −10 to − 40‰), with in situ secondary ion mass spectrometry (SIMS) analyses revealing microscale domains with values as low as − 50‰. Strongly negative δ 11 B values are systematically associated with boron enrichment (up to > 10,000 ppm), laminated microbial fabrics, and enrichments of multivalent and high-field-strength (HFS) cations. Stepwise leaching experiments and SIMS observations indicate that the measured boron-isotope signatures predominantly preserve primary depositional characteristics despite minor localized evaporative modification. To explain these coupled observations, we propose an EPS microenvironmental reactor model in which microbial activity within EPS-rich microenvironments generates localized physicochemical conditions distinct from those of bulk fluids. Within these microenvironments, local pH gradients associated with microbial activity promote the formation of tetrahedral borate, while EPS-associated multivalent and HFS cations facilitate boron retention during early opal-A polymerization. Progressive silica precipitation preferentially immobilizes isotopically light boron, producing strongly negative δ 11 B values together with characteristic multi-element enrichments. The model provides a mechanistic framework linking microbial activity, aqueous boron speciation, element partitioning, and silica precipitation, thereby accounting for the observed hierarchy of boron-isotope fractionation across geothermal systems spanning acidic to alkaline conditions. These findings indicate that opaline silica exhibiting δ 11 B ≤ − 20‰, together with boron enrichment, HFS-cation enrichment, and stromatolitic microfabrics, provides a powerful and testable geochemical criterion for biologically influenced silicification. Such negative δ 11 B values extend far beyond those of primary silicate reservoirs and, when coupled with complementary elemental and microstructural evidence, are consistent with biologically influenced boron sequestration during silica precipitation. The consistency of this signature across chemically diverse hydrothermal environments, together with its potential preservation in Paleoarchean hydrothermal deposits, suggests that boron isotopes offer a valuable tool for evaluating biosignatures in ancient terrestrial hydrothermal systems and silica-bearing environments, including Mars.",
+   "cited_by": 0,
+   "hits": [
+    "mars",
+    "biosignature"
+   ],
+   "general": [],
+   "relevance": 6,
+   "buzz": 4,
+   "summary_ja": "温泉の珪質シンターにおけるホウ素同位体を、ニュージーランド、三朝、プガ、エル・タティオの4つの熱水系で、水とシンターの対で多元素データと合わせて報告した研究である。水のδ11Bはおおむね−5〜−1‰(プガは約−13‰)の狭い範囲だが、シンターは約−10〜−40‰と大きく変動し、SIMSでは局所的に−50‰に達した。強い負のδ11Bはホウ素濃集、層状の微生物組織、多価・高電荷陽イオンの濃集と系統的に伴っていた。段階溶出実験などから、この同位体シグナルは主に堆積時の初生的特徴を保持していると示された。",
+   "why": "微生物による珪化を区別する生命痕跡指標の研究で、アストロバイオロジーの関心に合う。",
+   "score": 5.5
+  },
+  {
+   "journal": "GCA",
+   "jweight": 0.7,
+   "title": "Three-dimensional quantification of Ryugu matrix properties and constraints on aqueous alteration heterogeneity",
+   "doi": "https://doi.org/10.1016/j.gca.2026.11.032",
+   "url": "https://doi.org/10.1016/j.gca.2026.11.032",
+   "date": "2026-11-01",
+   "authors": [
+    "Mingqi Sun",
+    "Akira Tsuchiyama",
+    "Junya Matsuno",
+    "Megumi Matsumoto",
+    "Masahiro Yasutake",
+    "Tomoki Nakamura"
+   ],
+   "n_authors": 52,
+   "abstract": "",
+   "cited_by": 0,
+   "hits": [
+    "ryugu"
+   ],
+   "general": [],
+   "relevance": 6,
+   "buzz": 3,
+   "summary_ja": "",
+   "why": "リュウグウ試料の水質変成に関する話題で関心に近いが、アブストラクトがなく内容を判断できない。",
+   "score": 5.37
+  },
+  {
+   "journal": "EPSL",
+   "jweight": 0.7,
+   "title": "The influence of a long-lived basal magma ocean on the coupled core-mantle evolution of Mars",
+   "doi": "https://doi.org/10.1016/j.epsl.2026.120407",
+   "url": "https://doi.org/10.1016/j.epsl.2026.120407",
+   "date": "2026-10-13",
+   "authors": [
+    "R Liu",
+    "Yang Li",
+    "Zhigang Zhang",
+    "Yufeng Lin",
+    "Changyi Xu",
+    "Frédèric Deschamps"
+   ],
+   "n_authors": 9,
+   "abstract": "Recent seismic observations suggest the presence of a basal molten layer above the Martian core that may represent a long-lived basal magma ocean (BMO). However, its influence on the coupled thermal evolution of the Martian mantle and core remains poorly understood. Here, we employ a two-dimensional mantle convection model coupled with parameterized thermal evolution models for the core and BMO to investigate the long-term interior evolution of Mars. Our results show that a long-lived BMO modifies core-mantle thermal coupling by regulating heat exchange between the core and mantle and maintaining elevated temperatures in the lowermost mantle. In particular, enrichment of heat-producing elements (HPEs) within the BMO enhances deep interior heat retention, suppresses secular core cooling, inhibits inner-core growth, and promotes present-day mantle plume activity. We further find that reconciling a long-lived BMO with a present-day solid inner core requires both limited enrichment of HPEs within the BMO and relatively high core liquidus temperatures, which may be difficult to satisfy simultaneously. These results offer constraints on the thermal and magnetic evolution of Mars and highlight the importance of coupled mantle-BMO-core dynamics on Mars.",
+   "cited_by": 0,
+   "hits": [
+    "mars",
+    "martian"
+   ],
+   "general": [],
+   "relevance": 6,
+   "buzz": 4,
+   "summary_ja": "地震観測で示唆された火星核上の溶融層が長寿命の基底マグマオーシャン(BMO)である場合に、マントルと核の熱進化へ与える影響を、2次元マントル対流モデルと核・BMOのパラメータ化熱進化モデルを結合して調べた。BMOは核とマントルの熱交換を調節し、最下部マントルの高温を維持する。BMO内に発熱元素が濃集すると深部の熱保持が強まり、核の冷却や内核成長が抑えられ、現在のマントルプルーム活動が促される。現在固体内核が存在する状態とBMOの両立には、発熱元素濃集が限定的で核のリキダス温度が高いことが必要だが、同時に満たすのは難しいかもしれないとされる。",
+   "why": "火星内部構造・熱磁気進化に関する研究で、火星分野に合致するが内部ダイナミクス寄りである。",
+   "score": 5.33
+  },
+  {
+   "journal": "Nature Astronomy",
+   "jweight": 1.0,
+   "title": "Antarctica as a guide for future astrobiology ethics",
+   "doi": "https://doi.org/10.1038/s41550-026-03019-w",
+   "url": "https://doi.org/10.1038/s41550-026-03019-w",
+   "date": "2026-11-16",
+   "authors": [
+    "Emma Johanna Puranen"
+   ],
+   "n_authors": 1,
+   "abstract": "",
+   "cited_by": 0,
+   "hits": [
+    "astrobiolog"
+   ],
+   "general": [],
+   "relevance": 4,
+   "buzz": 3,
+   "summary_ja": "",
+   "why": "アストロバイオロジー倫理に関する話題だが、アブストラクトがなく内容を判断できず、研究論文というより論説的である。",
+   "score": 4.63
+  },
+  {
+   "journal": "GCA",
+   "jweight": 0.7,
+   "title": "Nanoscale chemistry of magnetite framboids in the tarda meteorite: a proxy for fluid chemistry",
+   "doi": "https://doi.org/10.1016/j.gca.2026.09.024",
+   "url": "https://doi.org/10.1016/j.gca.2026.09.024",
+   "date": "2026-09-23",
+   "authors": [
+    "Bennett J. K. Wilson",
+    "Gabriel A. Arcuri",
+    "Travis Casagrande",
+    "CM Andrei",
+    "Brian Langelier",
+    "Kimberly T. Tait"
+   ],
+   "n_authors": 7,
+   "abstract": "",
+   "cited_by": 1,
+   "hits": [],
+   "general": [
+    "meteorite"
+   ],
+   "relevance": 5,
+   "buzz": 3,
+   "summary_ja": "",
+   "why": "Tarda隕石(水質変成を受けた始原的隕石)のマグネタイトフランボイドを流体化学の指標とする研究で関心に近いが、アブストラクトがないため低めにした。",
+   "score": 4.6
+  },
+  {
+   "journal": "EPSL",
+   "jweight": 0.7,
+   "title": "In-situ sound velocities of iron-rich ringwoodite: Implications for the composition of the deep Martian mantle",
+   "doi": "https://doi.org/10.1016/j.epsl.2026.120474",
+   "url": "https://doi.org/10.1016/j.epsl.2026.120474",
+   "date": "2026-11-21",
+   "authors": [
+    "Rui Zhang",
+    "Duojun Wang",
+    "Nao Cai",
+    "Robert Farla",
+    "Xiaokang Feng",
+    "Chunyin Zhou"
+   ],
+   "n_authors": 13,
+   "abstract": "",
+   "cited_by": 0,
+   "hits": [
+    "martian"
+   ],
+   "general": [],
+   "relevance": 5,
+   "buzz": 3,
+   "summary_ja": "",
+   "why": "タイトルから火星深部マントルの組成に関する鉱物物理の研究と思われ、火星に関連するが、アブストラクトがないため評価は低めにした。",
+   "score": 4.43
+  },
+  {
+   "journal": "GCA",
+   "jweight": 0.7,
+   "title": "A new view of Xe and Ne in the Paleoarchean atmosphere from paired noble gas isotopic and trace element analyses of Barberton cherts",
+   "doi": "https://doi.org/10.1016/j.gca.2026.10.015",
+   "url": "https://doi.org/10.1016/j.gca.2026.10.015",
+   "date": "2026-10-15",
+   "authors": [
+    "Kelsey Woody",
+    "Rita Parai",
+    "David A. Fike",
+    "Clive Jones",
+    "Guillaume Avice",
+    "Mattison H. Barickman"
+   ],
+   "n_authors": 9,
+   "abstract": "The terrestrial atmosphere governs Earth’s habitability and remains our most accessible analogue to distant planetary atmospheres, making the evolution of its composition over Earth history a topic of great interdisciplinary scientific interest. Many different natural samples are capable of trapping and retaining atmospheric gases on billion-year timescales, providing a geochemical archive of bygone processes. These trapped gases record a progressive depletion in the abundance of xenon (Xe) accompanied by its isotopic fractionation in Earth’s Archean atmosphere. However, the detailed history of this loss and isotopic fractionation of Xe is imperfectly constrained, in part because calculations focus on the non-radiogenic light isotopes of Xe (which are the least abundant isotopes) to determine ancient atmospheric compositions. In this study, we employed the full spectrum of Xe isotopes measured in four cherts from the 3.55–3.26 Ga Onverwacht Group of the Barberton Greenstone Belt, South Africa to quantify Xe isotopic fractionation in the Paleoarchean atmosphere. First, we measured the concentration and spatial distribution of Te, Ba, U, and Th by secondary ion mass spectrometry in subsamples of each chert to estimate the expected composition of Xe produced in situ by nuclear reactions. We then analyzed chips of these subsamples for Ne, Ar, and Xe elemental and isotopic compositions. We find that Xe data from Onverwacht bulk cherts reflect mixing between Paleoarchean atmospheric Xe and modern atmospheric Xe, with minor inputs from Xe produced by U, Ba, and Te decay. A mixing model incorporating these five components and testing a range of possible Archean atmospheric compositions indicates that Xe in the ∼ 3.26–3.28 Ga atmosphere was fractionated by ≥ 19 - 3.2 + 3.1 ‰u −1 relative to modern air. Our results emphasize that even samples with noble gas compositions dominated by trapped ancient fluids may in detail reflect multicomponent mixing, and that estimates of the extent of mass-dependent Xe fractionation reported in previous studies are lower limits. Barberton chert 20 Ne/ 22 Ne ratios extend below the modern atmospheric ratio, which could reflect post-entrapment fractionation that preferentially retained heavy Ne isotopes, or may indicate the preservation of a trapped multi-component mixture including paleo-atmospheric 20 Ne/ 22 Ne that was subsequently raised by volcanic outgassing",
+   "cited_by": 0,
+   "hits": [
+    "habitab"
+   ],
+   "general": [],
+   "relevance": 4,
+   "buzz": 3,
+   "summary_ja": "南アフリカ・バーバートン緑色岩帯の3.55〜3.26 Gaのオンフェルワハト層群のチャート4試料について、全キセノン同位体を用いて古始生代大気のXe同位体分別を定量した研究である。まずSIMSでTe、Ba、U、Thの濃度と分布を測り、核反応で生じるその場Xeの組成を見積もった。続いてNe、Ar、Xeの元素・同位体組成を分析し、チャート全岩のXeデータは古始生代大気と他の成分との混合を反映するとしている。始生代大気でのXeの枯渇と同位体分別の詳細な履歴を制約する狙いである。",
+   "why": "初期地球大気の進化という居住可能性の背景に関わるが、直接の火星・氷衛星研究ではない。",
+   "score": 4.0
+  },
+  {
+   "journal": "EPSL",
+   "jweight": 0.7,
+   "title": "Mesosiderite formation by impact-driven ferrovolcanism on differentiated asteroids",
+   "doi": "https://doi.org/10.1016/j.epsl.2026.120466",
+   "url": "https://doi.org/10.1016/j.epsl.2026.120466",
+   "date": "2026-11-16",
+   "authors": [
+    "Weibiao Hsu",
+    "Lei Jin"
+   ],
+   "n_authors": 2,
+   "abstract": "",
+   "cited_by": 0,
+   "hits": [],
+   "general": [
+    "asteroid"
+   ],
+   "relevance": 3,
+   "buzz": 4,
+   "summary_ja": "",
+   "why": "分化小惑星での衝突駆動型フェロボルカニズムによるメソシデライト形成を扱うが、アブストラクトがなく、読者の主要関心からも外れる。",
+   "score": 3.7
+  },
+  {
+   "journal": "EPSL",
+   "jweight": 0.7,
+   "title": "Determining post-core formation accretion in asteroid 4-Vesta and implications for inner Solar System late accretion",
+   "doi": "https://doi.org/10.1016/j.epsl.2026.120451",
+   "url": "https://doi.org/10.1016/j.epsl.2026.120451",
+   "date": "2026-11-02",
+   "authors": [
+    "James M D Day",
+    "Jasmeet K. Dhaliwal"
+   ],
+   "n_authors": 2,
+   "abstract": "Highly siderophile element (HSE: Re, Os, Ir, Ru, Pt, Pd) abundances are reported for eucrites, diogenites and howardites from Vesta. The four orders of magnitude variation (1 × 10 –3 to 1 × 10 –6 × CI chondrite) and measured 187 Os/ 188 Os (0.103 to 3.07) ranges in eucrites primarily reflect post-crystallization impactor additions and constrain meteorites previously identified as pristine (<1 μg/g Ni) as having limited (<0.1%) chondritic HSE additions. Pristine eucrites have fractionated inter-element HSE ratios with respect to chondrites, with a wide range of 187 Os/ 188 Os, making them distinct and more HSE-rich than lunar mare basalts. These eucrites define the crustal Vesta HSE composition as broadly similar to modern terrestrial basaltic oceanic crust. Models assuming either residual metal in the mantle, or its complete exhaustion, during eucrite melt extraction predict an HSE enriched bulk silicate Vesta compared to bulk silicate Earth or bulk silicate Mars, requiring between 0.4 to 1.9% post-core formation accretion (PCFA). A preferred alternative model using regression of the HSE to MgO contents of eucrites and diogenites derives a composition between bulk silicate Earth and bulk silicate Moon, requiring ∼0.12% PCFA. Such a composition is like the HSE contents measured for peridotites considered to come from Vesta. The estimates of PCFA from this large dataset of vestan meteorites are all higher than previously determined estimates, requiring a proportional increase in mass from leftover planetesimal and asteroidal sources to the inner Solar System planets.",
+   "cited_by": 0,
+   "hits": [
+    "mars"
+   ],
+   "general": [],
+   "relevance": 3,
+   "buzz": 3,
+   "summary_ja": "ユークライト、ダイオジェナイト、ハワーダイトの親天体ベスタについて、親鉄元素(Re、Os、Ir、Ru、Pt、Pd)の存在度を報告した。ユークライトの大きな変動は主に結晶化後の衝突天体の添加を反映し、「pristine」とされた隕石でもコンドライト成分の添加は0.1%未満と制約された。ベスタのバルクケイ酸塩は、モデルにより0.4〜1.9%または約0.12%の核形成後集積(PCFA)を必要とし、いずれも従来推定より高い。これは内側太陽系の後期集積の見積もり増加を要請するという。",
+   "why": "隕石に基づく後期集積の研究で、惑星科学ではあるが火星・氷衛星・アストロバイオからは距離がある。",
+   "score": 3.4
+  },
+  {
+   "journal": "GCA",
+   "jweight": 0.7,
+   "title": "Trace element distribution in coarse-grained Ca-Al-rich inclusions by femtosecond LA-ICP-MS: Implications for U-Pb chronology",
+   "doi": "https://doi.org/10.1016/j.gca.2026.10.033",
+   "url": "https://doi.org/10.1016/j.gca.2026.10.033",
+   "date": "2026-10-24",
+   "authors": [
+    "Merel E. Onderwater",
+    "Elishevah M. M. E. van Kooten",
+    "Glenn MacPherson",
+    "Alexander N. Krot",
+    "Martin Bizzarro"
+   ],
+   "n_authors": 5,
+   "abstract": "Calcium-aluminium-rich inclusions (CAIs) in chondritic meteorites are the first solids that formed in the Solar System, as established by U-Pb chronology. After initial condensation, coarse-grained CAIs (Compact Type A, Type B, Type C) experienced melting, resulting in igneous partitioning and spatial redistribution of trace elements among constituent minerals. Understanding these distributions is essential for identifying trace-element host phases and interpreting U-Pb ages. Rare earth elements (REEs) and the actinides Th and U are particularly informative tracers, yet actinide behavior in coarse-grained CAIs remains poorly constrained. Further, the decay of short-lived 247 Cm to 235 U (t 1/2 = 15.6 Myr) complicates U-Pb age determination of bulk CAIs, but its impact at the mineral scale remains elusive. Here, we present major- and trace-element distribution maps of six coarse-grained CAIs mainly composed of melilite, Al,Ti-pyroxene, anorthite and spinel (±forsterite) from CV3 (Vigarano-type) chondrites acquired by femtosecond laser ablation ICP-MS. In CAIs lacking perovskite or hibonite, our results show that Al,Ti-pyroxene is the dominant host of U, Th, and most REEs, with strong enrichments observed toward pyroxene grain edges, whereas light REEs reside in melilite. Trace-element zonation reflects igneous fractional crystallization and is overprinted by melt evaporation, which caused depletion of the most volatile REEs (Yb, Eu, Ce) and U in CAI outer regions and rims. Using Nd and Th distribution maps as proxies for Cm, we model the effects of 247 Cm- 235 U decay on mineral-scale U isotopic compositions. Variable Cm-U partitioning among coexisting minerals is predicted to generate resolvable inter-mineral 235 U/ 238 U variations, with the largest excesses in melilite. These variations can produce apparent U-Pb age offsets of ∼0.1–1.0 Myr when U isotopic compositions and radiogenic Pb are derived from isotopically distinct mineral reservoirs, but generally remain small (< 0.15 Myr) when using bulk U isotopic compositions. Our results demonstrate that fractional crystallization and melt evaporation exert a primary control on U distribution and isotope systematics in igneous CAIs and provide new constraints on the interpretation and robustness of high-precision U-Pb chronology of the earliest Solar System solids.",
+   "cited_by": 0,
+   "hits": [],
+   "general": [
+    "meteorite",
+    "solar system"
+   ],
+   "relevance": 3,
+   "buzz": 3,
+   "summary_ja": "CV3コンドライト中の粗粒CAI(Compact Type A、Type B、Type C)6個について、フェムト秒レーザーアブレーションICP-MSで主要・微量元素の分布マップを取得した。ペロブスカイトやヒボナイトを含まないCAIでは、Al,Ti-輝石がU、Th、大半のREEの主要な保持相で、輝石の粒縁で濃集が強く、軽REEはメリライトに存在する。微量元素の累帯構造は火成分別結晶作用を反映し、融体の蒸発により最も揮発性のREE(Yb、Eu、Ce)とUがCAIの外側領域とリムで枯渇している。(アブストラクトは途中で切れている。)",
+   "why": "隕石・初期太陽系の年代学で火星やアストロバイオとは直接結びつかないが、始原的隕石の研究として周辺的に関連する。",
+   "score": 3.4
+  },
+  {
+   "journal": "GCA",
+   "jweight": 0.7,
+   "title": "Textures, mineral chemistry and oxygen isotopic composition of the ungrouped pallasite Lieksa – complex collisional history in a previously unsampled parent body",
+   "doi": "https://doi.org/10.1016/j.gca.2026.11.034",
+   "url": "https://doi.org/10.1016/j.gca.2026.11.034",
+   "date": "2026-11-01",
+   "authors": [
+    "Laura Kotomaa",
+    "Jussi S. Heinonen",
+    "Tomas Kohout",
+    "Radoslaw M. Michallik",
+    "Ermei M. Mäkilä",
+    "Martin John Whitehouse"
+   ],
+   "n_authors": 7,
+   "abstract": "We report the results of a study of the ungrouped pallasite Lieksa that includes measurements of its mineral chemistry, oxygen isotopic compositions, and interpretation of its petrology. The Lieksa pallasite is a unique meteorite that originates from a previously unknown parent body. It consists of small (1–5 mm) rounded and homogeneous olivine grains (Fa 23±0.2 ) embedded in an ataxic FeNi matrix with micro-Widmanstätten and duplex plessite with a Ni concentration of ∼10 wt%. The olivine grains are found in clusters of several adjacent grains with conjoined grain boundaries that meet at roughly equal angles of 120°, containing small amounts of interstitial FeNi and troilite. Accessory phases include Fe-Cr-spinel (#Mg 52–62 ; #Al 73–82 ), troilite, merrillite (#Mg 21 ), augite (Wo 35 Fs 11 ) and high-Ca pyroxene (Wo 52 Fs 7 ). Spinel is present as three different types of inclusions, of which the largest ones are subhedral and have resorbed grain boundaries in contact with the FeNi metal, whereas the smaller ones are present as rounded inclusions in olivine and angular inclusions at the metal-silicate interface. All phases in Lieksa are homogeneous in composition and lack zoning, suggesting that they were equilibrated in the same thermal event. The oxygen isotope compositions of Lieksa olivine fall between those of PMG and IIIAB, suggesting that Lieksa originates from a previously unknown parent body with unique isotopic fingerprint. We suggest that the Lieksa ungrouped pallasite formed as a result of at least two generations of impact-induced fracturing separated by a period of annealing and followed by rapid cooling of the metal phase.",
+   "cited_by": 0,
+   "hits": [],
+   "general": [
+    "meteorite"
+   ],
+   "relevance": 3,
+   "buzz": 3,
+   "summary_ja": "分類不能パラサイトLieksaについて、鉱物化学、酸素同位体組成、岩石学的解釈を報告している。1〜5 mmの丸いかんらん石(Fa23)が、ミクロウィドマンシュテッテン構造を持つ無構造のFeNiマトリクス中に存在し、スピネル、トロイライト、メリライトなどを副次相として含む。全ての相は組成が均質で累帯構造を欠き、同一の熱事象で平衡化したことを示唆する。かんらん石の酸素同位体組成はPMGとIIIABの間に位置し、未知の母天体に由来すると解釈されている。",
+   "why": "小惑星母天体の分化と衝突史を扱う隕石研究で、惑星科学としては有益だが、読者の主要関心である火星・氷衛星・アストロバイオからは遠い。",
+   "score": 3.4
+  }
+ ]
+}
