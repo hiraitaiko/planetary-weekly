@@ -1,0 +1,223 @@
+{
+ "week": "2026-W50",
+ "generated": "2026-12-07",
+ "since": "2026-11-21",
+ "n_scanned": 1030,
+ "picks": [
+  {
+   "journal": "Nature",
+   "jweight": 1.0,
+   "title": "Evidence of abiotic phosphorylation in samples from asteroid Bennu",
+   "doi": "https://doi.org/10.1038/s41586-026-11329-2",
+   "url": "https://doi.org/10.1038/s41586-026-11329-2",
+   "date": "2026-12-02",
+   "authors": [
+    "Yuta Hirakawa",
+    "Yoshinori Takano",
+    "Toshiki Koga",
+    "Yoshihiro Furukawa",
+    "Yasuhiro Oba",
+    "Hiroshi Naraoka"
+   ],
+   "n_authors": 11,
+   "abstract": "Phosphoester linkages (C-O-P) are integral structures in genetic and metabolic functions of terrestrial life1. So far, no traces of abiotically formed phosphoesters have been detected on Earth or in extraterrestrial materials, and it remains unknown how phosphoesters became used in biology. Samples returned from the asteroid (101955) Bennu contain diverse organic molecules2 and soluble phosphates3, providing an opportunity to investigate abiotic formation of organophosphorus compounds. Here we report the detection of methyl (CH3-) and ethyl (C2H5-) phosphoester compounds in Bennu samples at concentrations of about 30-200 pmol g-1. A sample of 'mottled' Bennu material3,4 contains more abundant phosphoester compounds than homogenized aggregate (unsorted) material. Evaporation of phosphate-rich fluids5 containing organic molecules2 in the parent body of Bennu could have driven the formation of phosphoesters. Laboratory experiments support the dehydration-driven formation of methyl phosphates from inorganic phosphates and methanol under aqueous conditions. This formation process is consistent with previously proposed reactions for prebiotic phosphoester formation on the early Earth. The detection of phosphoesters in Bennu samples provides evidence of abiotic phosphorylation in nature.",
+   "cited_by": 1,
+   "hits": [
+    "prebiotic",
+    "bennu"
+   ],
+   "general": [],
+   "relevance": 10,
+   "buzz": 10,
+   "summary_ja": "ベンヌ試料から、メチルおよびエチルのリン酸エステル化合物が約30〜200 pmol/gの濃度で検出された。まだら状(mottled)の試料は、均質化した試料よりもリン酸エステルを多く含んでいた。母天体でリン酸を含む流体が蒸発する過程でリン酸エステルが形成された可能性があり、実験では無機リン酸とメタノールから水溶液条件下で脱水によりメチルリン酸が生成することが支持された。これはベンヌ試料に非生物的なリン酸化の証拠があることを示す。",
+   "why": "サンプルリターン試料における前生物化学・有機物の成果で、ベンヌ/リュウグウ論文への高評価と強く合致する。",
+   "score": 10.42
+  },
+  {
+   "journal": "EPSL",
+   "jweight": 0.7,
+   "title": "Crustal magnetization features suggest ancient subsurface magmatism at Olympus Mons",
+   "doi": "https://doi.org/10.1016/j.epsl.2026.120502",
+   "url": "https://doi.org/10.1016/j.epsl.2026.120502",
+   "date": "2026-11-30",
+   "authors": [
+    "Kuixiang Zhang",
+    "Can Huang",
+    "Jipeng Qin",
+    "Hao Luo",
+    "Yasong S. Ge",
+    "Aimin Du"
+   ],
+   "n_authors": 6,
+   "abstract": "As the largest shield volcano in the solar system, the ancient subsurface geological activities of Olympus Mons remain poorly constrained. In this study, we investigate the (de)magnetization and magmatic processes beneath the Olympus Mons region based on magnetic and gravity fields. The combined analysis reveals a partial north-south asymmetry: the northern region characterized by strongly reduced magnetic fields spatially includes a positive Bouguer gravity anomaly, whereas the southern region retains residual magnetization and lacks a significant gravity anomaly. To explain these contrasting signatures, we construct separate geophysical models for the two regions. A shallow magma chamber in the north may account for the coupled gravity anomaly and demagnetization, while distributed dike intrusions in the south could produce partial demagnetization with little gravity anomaly. These findings suggest that such asymmetric magnetization preserves a record of spatial differentiation in the subsurface magmatic system and thermal modification of Olympus Mons. These scenarios require future geophysical, mineralogical, and geological observations to be rigorously tested. The joint magnetic-gravity analysis can be extended to other Martian magmatic provinces where analogous coupled magnetic and gravity signatures are detected.",
+   "cited_by": 0,
+   "hits": [
+    "martian"
+   ],
+   "general": [],
+   "relevance": 8,
+   "buzz": 5,
+   "summary_ja": "オリンポス山地域の磁場と重力場を組み合わせて解析し、地殻の(消)磁化とマグマ活動を調べた。北部では強く低下した磁場が正のブーゲー重力異常と重なり、南部では残留磁化があって顕著な重力異常がないという南北非対称性が見られた。北部の浅部マグマだまりが重力異常と消磁を説明でき、南部では分散したダイク貫入が重力異常をほとんど伴わない部分的な消磁を生むと解釈された。これらのシナリオの検証には今後の地球物理・鉱物学・地質学的観測が必要とされる。",
+   "why": "火星の最大火山の地下マグマ活動を探る地質・地球物理研究で、火星地質への関心に直結する。",
+   "score": 6.83
+  },
+  {
+   "journal": "EPSL",
+   "jweight": 0.7,
+   "title": "Mass spectral evidence for iron sulfate in Venus’ cloud aerosols",
+   "doi": "https://doi.org/10.1016/j.epsl.2026.120500",
+   "url": "https://doi.org/10.1016/j.epsl.2026.120500",
+   "date": "2026-12-01",
+   "authors": [
+    "Rakesh Mogul",
+    "M. Yu. Zolotov",
+    "Michael Joseph Way",
+    "Sanjay Shridhar Limaye"
+   ],
+   "n_authors": 4,
+   "abstract": "Venus’ cloud aerosols play pivotal roles in the thermal, chemical, and optical properties of the atmosphere. Here, we present mass spectral evidence that the cloud aerosols contain abundant iron sulfates. Data from the Pioneer Venus Large Probe Neutral Mass Spectrometer (LNMS) suggest that cloud aerosols inadvertently collected into the inlets at ∼48–51 km and thermally decomposed below the clouds, releasing several compounds into the LNMS. At ≤23 km, multiple iron species ( 54 Fe + , 56 FeO + , 54 FeO + , 56 Fe 2 O + , and 56 Fe 2 O 2 + ) and other decomposition gases were detected. Quantitative treatment of these mass signals suggested the release of Fe 2 O 3 , SO 2 , O 2 , SO 3 , H 2 SO 4 , and H 2 O, consistent with the thermal decomposition of hydronium-bearing ferric sulfates. The resulting mole ratio for iron to sulfate (2.0 ± 1.1) aligns with hydronium jarosite ((H 3 O)Fe 3 (SO 4 ) 2 (OH) 6 ), which likely formed within the inlets after aerosol capture, dehydration, and loss of sulfuric acid. Our thermochemical calculations support these assessments. Speciation of the ferric sulfates in the native aerosols remains unconstrained ( e.g. , solution and/or particle phases). Peak fits to the thermal release profiles yielded the abundances of the bulk iron (0.8 ± 0.5 mg m −3 ) and aerosol-derived compounds, including hydronium jarosite (2.2 ± 1.2 mg m −3 , 30 ± 17 wt%), water (3.7 ± 0.4 mg m −3 , 50 ± 10 wt%), and sulfuric acid (1.5 ± 0.2 mg m −3 , 20 ± 5 wt%). Surface sourcing of the cloud iron is likely minor. Instead, cosmic dust influx could deliver iron to the clouds in a geologically short time (2.4 ± 1.5 Myr).",
+   "cited_by": 0,
+   "hits": [],
+   "general": [
+    "venus"
+   ],
+   "relevance": 5,
+   "buzz": 6,
+   "summary_ja": "パイオニア・ヴィーナス大気探査機の中性質量分析計(LNMS)のデータから、金星の雲エアロゾルに鉄硫酸塩が豊富に含まれる証拠を示した研究。高度約48〜51 kmで取り込まれたエアロゾルが雲底下で熱分解し、23 km以下で複数の鉄種や分解ガスが検出された。定量解析ではヒドロニウム含有の第二鉄硫酸塩の熱分解と整合し、鉄と硫酸塩のモル比は2.0±1.1で、ヒドロニウムジャロサイトと一致する。バルク鉄は0.8±0.5 mg m⁻³、ジャロサイトは2.2±1.2 mg m⁻³と見積もられたが、元のエアロゾル中での化学種は未確定である。",
+   "why": "火星や氷衛星そのものではないが、硫酸塩・ジャロサイトという火星でも重要な鉱物と大気エアロゾル化学に関わり、比較惑星学の観点で一定の関心を引く。",
+   "score": 5.5
+  },
+  {
+   "journal": "Nature Communications",
+   "jweight": 0.6,
+   "title": "Prevailing views on the co-evolution of life and oxygen",
+   "doi": "https://doi.org/10.1038/s41467-026-79643-x",
+   "url": "https://doi.org/10.1038/s41467-026-79643-x",
+   "date": "2026-12-01",
+   "authors": [
+    "Lewis Alcott",
+    "Heda Agić"
+   ],
+   "n_authors": 2,
+   "abstract": "Our understanding of the trajectory and dynamics of Earth's habitable state is the result of decades of geological, geochemical, and evolutionary data collection, synthesis, interpretation, and modelling. Regular review papers afford an efficient means of disseminating a broad range of these viewpoints, but even these are often guided to some degree by an undercurrent of subjectivity. Here, we present the results of a questionnaire answered by over 130 experts (n = 133), to assess the range in current understanding of how life and oxygen have evolved over Earth's history. We also assess how and to what extent have these gaps in knowledge been addressed in recent years. Importantly, this approach is not an attempt to present a consensus view, but rather to provide an estimate of the degree of community confidence on specific aspects that may support future research goals. The questionnaire results show the influence of specific high impact papers on community perception, and also provide uncertainty envelopes for the timings and magnitudes of ocean/atmosphere oxygenation based on community response. This effort also demonstrates either a lack of interdisciplinary communication or embedded interdisciplinary disagreements on some topics that we hope can be resolved in the near future.",
+   "cited_by": 1,
+   "hits": [
+    "habitab"
+   ],
+   "general": [],
+   "relevance": 3,
+   "buzz": 5,
+   "summary_ja": "地球史における生命と酸素の共進化について、専門家133名を対象にアンケートを実施した結果を報告している。海洋・大気の酸素化の時期や規模について、コミュニティの回答に基づく不確実性の範囲を示した。特定の影響力の大きい論文がコミュニティの認識に与える影響も示された。一部のテーマでは、分野間の対話不足または根本的な見解の相違があることが示唆されている。",
+   "why": "地球の居住可能性と酸素化の理解に関わる話題で、アストロバイオロジーとは間接的に関連するが、火星・氷衛星・有機物の研究ではない。",
+   "score": 3.9
+  },
+  {
+   "journal": "GCA",
+   "jweight": 0.7,
+   "title": "Apatite in Chang’e-6 mare basalts reveals a heterogeneous distribution of chlorine in the Moon",
+   "doi": "https://doi.org/10.1016/j.gca.2026.10.007",
+   "url": "https://doi.org/10.1016/j.gca.2026.10.007",
+   "date": "2026-10-08",
+   "authors": [
+    "Sen Hu",
+    "M. Qiu",
+    "Linxi Li",
+    "Hejiu Hui",
+    "Jialong Hao",
+    "Huicun He"
+   ],
+   "n_authors": 14,
+   "abstract": "Chlorine (Cl) serves as a crucial volatile element, providing insight into the magmatic processes and volatile inventory of the Moon. The lunar rocks have notably elevated Cl isotopic compositions; however, no information is available about the Cl and its isotopes on the farside. Here, we report a petrographic, chemical, and Cl isotopic study of apatite in the Chang’e-6 (CE6) mare basalt collected from the South Pole–Aitken (SPA) basin. CE6 mare apatite was measured to have a Cl abundance of 0.04–3.36 wt%. We estimated a Cl abundance of ∼0.6 μg g −1 for the CE6 mantle source, slightly higher than that (0.26–0.32 μg g −1 ) estimated from Apollo low-titanium mare basalts and lower than that (∼1.3 μg g −1 ) of Chang’e-5 low-titanium mare basalt. Cl abundances in the mantle source of low-titanium mare basalts exhibit a positive correlation towards the crystallization ages, highlighting a heterogeneous distribution of chlorine in the lunar mantle. The measured chlorine isotopic compositions (δ 37 Cl, 14.5 ± 2.0‰ to 27.2 ± 2.2‰) are mostly higher than that of nearside mare basalts (0–20‰). CE6 mare apatite shows a positive correlation between Cl abundances and Cl isotopic compositions, comparable with the trend defined by the low-titanium mare apatite collected from the nearside hemisphere. We infer that the high δ 37 Cl values of CE6 mare apatite were associated with magmatic fractionation of Cl coupled with an elevated chlorine isotopes in the mantle source, favoring the model that the massive formation impact event of SPA would have imprinted the chlorine isotopic compositions in the underlying mantle rocks.",
+   "cited_by": 0,
+   "hits": [],
+   "general": [
+    "moon",
+    "lunar"
+   ],
+   "relevance": 3,
+   "buzz": 4,
+   "summary_ja": "月の裏側にある南極エイトケン盆地から採取された嫦娥6号の海玄武岩中のアパタイトについて、岩石学的・化学的・Cl同位体的に調べた。アパタイトのCl含有量は0.04〜3.36 wt%で、δ37Clは14.5〜27.2‰と、近side海玄武岩(0〜20‰)より概して高かった。低Ti海玄武岩のマントル源のCl量は結晶化年代と正の相関を示し、月マントルにおける塩素の不均質な分布を示唆する。高いδ37Cl値は、マグマ過程でのClの分別と、マントル源での高いCl同位体比に関連すると推論している。",
+   "why": "月試料のCl同位体研究で、読者が低評価をつけた火星のCl同位体論文に近く、関心とは距離がある。",
+   "score": 3.7
+  },
+  {
+   "journal": "EPSL",
+   "jweight": 0.7,
+   "title": "From supernovae to the protoplanetary disc: preservation bias of carrier phases evidenced by p-process samarium isotopes",
+   "doi": "https://doi.org/10.1016/j.epsl.2026.120501",
+   "url": "https://doi.org/10.1016/j.epsl.2026.120501",
+   "date": "2026-12-02",
+   "authors": [
+    "Paul Frossard",
+    "James W. Ball",
+    "Mattias Ek",
+    "Maria Schönbächler"
+   ],
+   "n_authors": 4,
+   "abstract": "Tracing dust provenance in the protoplanetary disc is essential for understanding the accretion of planets. Distinct nucleosynthetic isotope signatures inherited from heterogeneously distributed stellar dust provide key constraints. Here, we show that Sm isotope compositions in chondrites exhibit p -process variations of supernova origin produced by the γ -process, reflected by 144 Sm depletions in the carbonaceous and enrichments in the non-carbonaceous reservoir relative to Earth. The incorporation of Ca, Al-rich inclusions (CAI) can account for part of these variations but other components, including one with a Sm isotope composition similar to that of a group of Fractionated Unknown Nuclear (FUN) CAIs, are also required. The data indicate that supernova-derived isotope signatures, including neutron-rich isotopes near Fe (e.g., 50 Ti) and p -nuclides, behaved similarly during reservoir mixing and/or thermal processing in the protoplanetary disc. We propose that the 144 Sm-rich and 50 Ti-poor (FUN-like) compositions were carried in relatively labile minerals such as silicates and were preferentially destroyed to produce the signatures observed in the inner Solar System’s materials. In contrast, the decoupling of rare-earth element isotope variations from those of other elements likely reflects another preservation bias linked to the mineralogy of carrier phases, potentially sulphides. Finally, we show that the p -process heterogeneity in Nd isotopes is restricted to carbonaceous chondrites and confirm the radiogenic origin of the elevated 142 Nd/ 144 Nd ratio of the bulk silicate Earth and its non-chondritic nature.",
+   "cited_by": 0,
+   "hits": [
+    "carbonaceous chondrite"
+   ],
+   "general": [],
+   "relevance": 3,
+   "buzz": 3,
+   "summary_ja": "コンドライトのSm同位体組成には、γ過程で生じた超新星起源のpプロセス変動があり、炭素質コンドライトでは144Smが欠乏し、非炭素質では地球に対し富化していることを示した。CAIの混入は変動の一部を説明するが、FUN CAIに似た別の成分も必要とされる。144Smに富み50Tiに乏しい成分はシリケイトなど不安定な鉱物に担われ、内側太陽系で選択的に破壊されたと提案している。希土類元素同位体の変動が他元素と切り離されているのは、硫化物などの担体鉱物に関連した保存バイアスによる可能性がある。",
+   "why": "原始惑星系円盤での塵の起源に関する同位体研究で、惑星形成には関わるが主要関心とはやや遠い。",
+   "score": 3.4
+  },
+  {
+   "journal": "EPSL",
+   "jweight": 0.7,
+   "title": "Long-lived thermal dynamo generation on differentiated, impact-disrupted planetesimals",
+   "doi": "https://doi.org/10.1016/j.epsl.2026.120503",
+   "url": "https://doi.org/10.1016/j.epsl.2026.120503",
+   "date": "2026-12-01",
+   "authors": [
+    "Hannah Sanderson",
+    "J. F. J. Bryson",
+    "Claire I. O. Nichols"
+   ],
+   "n_authors": 3,
+   "abstract": "Meteorites containing both metal and silicates indicate that some planetesimals were partially differentiated and/or processes mixed planetesimal cores and mantles post-differentiation. Time-resolved paleomagnetic records in these meteorite groups sheds light on the differentiation and mixing histories of such bodies. Previous studies measured paleomagnetic remanences in two such meteorite groups, the IIE irons and the Main Group pallasites, and used thermal evolution and dynamo generation modelling to recover parent body properties. However, these studies assumed that these meteorites only recorded magnetic fields generated by core solidification; an assumption recently shown to be invalid. We use a planetesimal thermal evolution and dynamo generation model that considers thermal and compositional drivers of dynamo generation simultaneously to re-evaluate the parent body properties of the IIE irons and Main Group pallasites and constrain their formation mechanisms. We find that none of the remanences require core solidification, but later-formed remanences record dynamos driven by core solidification in a higher percentage of model runs. Across our successful model runs, the Main Group pallasite and IIE iron parent bodies have modal radii of ∼ 400 km with modal core radius fractions of ∼ 0.5 and ∼ 0.7, respectively. Impacts shaped both parent bodies: the Main Group pallasites formed far from the core-mantle-boundary supporting formation by impacts rather than ferromagmatism, and the IIE iron’s core radius fraction suggests the parent body experienced mantle-stripping collisions. Overall, combining meteorite paleomagnetism with thermal evolution and dynamo generation models provides insights into the long-term evolution of differentiated planetesimals, their interior structures, and metal-silicate mixing on these bodies.",
+   "cited_by": 0,
+   "hits": [],
+   "general": [
+    "meteorite"
+   ],
+   "relevance": 3,
+   "buzz": 3,
+   "summary_ja": "分化後に衝突で破壊された微惑星について、熱的・組成的駆動を同時に考慮したダイナモ生成モデルで、IIE鉄隕石とメインググループパラサイトの母天体特性を再評価している。いずれの残留磁化もコア固化を必須とせず、後期に形成された残留磁化ほどコア固化駆動のダイナモを記録する割合が高い。母天体の半径はどちらも最頻値で約400 kmで、コア半径比はそれぞれ約0.5と約0.7だった。メインググループパラサイトはコア-マントル境界から遠い位置で形成され、強磁性マグマ活動よりも衝突形成を支持する。",
+   "why": "隕石と母天体の内部進化・ダイナモ研究で、惑星科学としては近いが火星・氷衛星・アストロバイオ直結ではない。",
+   "score": 3.4
+  },
+  {
+   "journal": "EPSL",
+   "jweight": 0.7,
+   "title": "A new half-life for 146Sm: Implications for lunar chronology",
+   "doi": "https://doi.org/10.1016/j.epsl.2026.120326",
+   "url": "https://doi.org/10.1016/j.epsl.2026.120326",
+   "date": "2026-09-24",
+   "authors": [
+    "Quinn R. Shollenberger",
+    "Lars E. BORG",
+    "A. R. L. Kavner",
+    "Kelly N. Kmak",
+    "Stephen T. P. Boyd",
+    "John D. Despotopulos"
+   ],
+   "n_authors": 18,
+   "abstract": "",
+   "cited_by": 1,
+   "hits": [],
+   "general": [
+    "lunar"
+   ],
+   "relevance": 3,
+   "buzz": 2,
+   "summary_ja": "",
+   "why": "アブストラクトがなく詳細は不明だが、146Smの半減期と月年代学への影響が主題で、火星隕石年代学と技術的に近い可能性があるにとどまる。",
+   "score": 3.1
+  }
+ ]
+}
